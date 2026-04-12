@@ -1,13 +1,16 @@
-# 📱 Smartphone Data Analysis & Exploratory Data Analysis (EDA)
+# 📱 Mobile Data Analysis & Exploratory Data Analysis (EDA)
 
 ## 🚀 Project Overview
 This project performs comprehensive **Exploratory Data Analysis (EDA)** on a mobile dataset to uncover key patterns, relationships, and pricing drivers across different smartphone brands and specifications.
+
+The dataset used in this project was **collected through web scraping from Flipkart**, ensuring real-world, up-to-date mobile specifications for analysis.
 
 The analysis focuses on understanding how features like **RAM, storage (ROM), camera quality, and battery capacity** influence mobile pricing in the market.
 
 ---
 
 ## 🎯 Objectives
+- Perform **data collection using web scraping**
 - Perform **data cleaning and preprocessing**
 - Conduct **univariate, bivariate, and correlation analysis**
 - Identify **key drivers of mobile price**
@@ -18,6 +21,7 @@ The analysis focuses on understanding how features like **RAM, storage (ROM), ca
 
 ## 📂 Dataset Summary
 - Total Records: **204 mobiles**
+- Data Source: **Web Scraped Dataset**
 - Features include:
   - Brand
   - Price
@@ -72,29 +76,34 @@ The analysis focuses on understanding how features like **RAM, storage (ROM), ca
 
 ## 🛠️ Tech Stack
 - **Python**
-- **Pandas** – Data manipulation
-- **NumPy** – Numerical operations
-- **Matplotlib & Seaborn** – Visualization
+- **Pandas**
+- **NumPy**
+- **Matplotlib & Seaborn**
 - **Jupyter Notebook**
+- **BeautifulSoup / Requests** (for Web Scraping)
 
 ---
 
 ## 🔍 Key Steps Performed
 
-### 1. Data Cleaning
+### 1. Data Collection
+- Collected mobile data using **web scraping techniques**
+- Extracted structured information from online sources
+
+### 2. Data Cleaning
 - Removed missing values and inconsistencies
 - Standardized feature formats
 
-### 2. Exploratory Data Analysis
+### 3. Exploratory Data Analysis
 - Distribution analysis
 - Correlation heatmaps
-- Pairwise feature relationships
+- Feature relationship analysis
 
-### 3. Outlier Detection
+### 4. Outlier Detection
 - Applied **IQR method** to identify extreme values
 
-### 4. Feature Importance Analysis
-- Evaluated numerical relationships using correlation metrics
+### 5. Feature Importance Analysis
+- Evaluated relationships using correlation metrics
 
 ---
 
@@ -111,6 +120,9 @@ The analysis focuses on understanding how features like **RAM, storage (ROM), ca
 - Assists companies in **pricing strategy optimization**
 - Identifies **high-impact features for product design**
 
+---
+
+## 📁 Project Structure
 ---
 
 ## 📈 Future Improvements
