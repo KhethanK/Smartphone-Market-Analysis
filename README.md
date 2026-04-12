@@ -1,4 +1,4 @@
-# 📱 Mobile Data Analysis & Exploratory Data Analysis (EDA)
+# 📱 Smartphone Data Analysis & Exploratory Data Analysis (EDA)
 
 ## 🚀 Project Overview
 This project performs comprehensive **Exploratory Data Analysis (EDA)** on a mobile dataset to uncover key patterns, relationships, and pricing drivers across different smartphone brands and specifications.
